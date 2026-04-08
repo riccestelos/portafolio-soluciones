@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Chatbot de atención",
+    "icono": "💬",
+    "imagen": "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1200&q=80",
+    "categoria": "Automatización",
+    "descripcion_corta": "Atiende preguntas frecuentes de clientes en tiempo real con una experiencia moderna y escalable.",
+    "caso_uso": "Permite responder consultas frecuentes, canalizar conversaciones, capturar leads y mejorar la experiencia del cliente sin depender totalmente del equipo humano. Ideal para áreas comerciales, soporte y canales digitales que necesitan velocidad y consistencia.",
+    "beneficios": "Atención 24/7, reducción de carga operativa, mejora en tiempos de respuesta, experiencia consistente",
+    "created_at": "2026-04-07T22:31:00.000Z",
+    "updated_at": "2026-04-07T22:31:00.000Z"
+  },
+  {
+    "id": 2,
+    "nombre": "Automatización de leads",
+    "icono": "🚀",
+    "imagen": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+    "categoria": "Ventas",
+    "descripcion_corta": "Captura, clasifica y activa prospectos con procesos más ágiles y orientados a conversión.",
+    "caso_uso": "Centraliza formularios, clasifica oportunidades según reglas de negocio y dispara seguimientos automáticos para acelerar la conversión comercial. Es útil para equipos que quieren menos fricción operativa y más velocidad en el cierre.",
+    "beneficios": "Más velocidad comercial, mejor seguimiento, menos pérdida de oportunidades, priorización automática",
+    "created_at": "2026-04-07T22:31:00.000Z",
+    "updated_at": "2026-04-07T22:31:00.000Z"
+  },
+  {
+    "id": 3,
+    "nombre": "Analítica comercial",
+    "icono": "📊",
+    "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    "categoria": "Inteligencia de negocio",
+    "descripcion_corta": "Convierte datos comerciales en decisiones más claras con tableros visuales y accionables.",
+    "caso_uso": "Consolida información comercial en tableros visuales para identificar tendencias, cuellos de botella, rendimiento por canal y oportunidades de mejora. Excelente para líderes que necesitan visibilidad del pipeline y foco en KPIs.",
+    "beneficios": "Mejor toma de decisiones, visibilidad del pipeline, monitoreo de KPIs, detección de oportunidades",
+    "created_at": "2026-04-07T22:31:00.000Z",
+    "updated_at": "2026-04-07T22:31:00.000Z"
+  }
+]

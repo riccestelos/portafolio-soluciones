@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio de Soluciones</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-copy">
+        <span class="hero-badge">Soluciones empresariales</span>
+        <h1>Transforma procesos con un portafolio claro, moderno y listo para vender</h1>
+        <p>Presenta tus soluciones como una vitrina comercial digital: explica el problema, muestra el valor y administra tu catálogo desde un solo lugar.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5215530050414?text=Hola%20Ricardo%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20soluciones." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Hablar por WhatsApp</a>
+          <a href="mailto:ricardo.cestelos@novasoftla.com?subject=Informaci%C3%B3n%20sobre%20soluciones&body=Hola%20Ricardo%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20soluciones." class="btn btn-secondary">Solicitar información por correo</a>
+        </div>
+      </div>
+      <div class="hero-highlight">
+        <div class="highlight-card">
+          <strong>Catálogo comercial</strong>
+          <span>Presenta propuestas con estructura visual clara y profesional.</span>
+        </div>
+        <div class="highlight-card">
+          <strong>Gestión simple</strong>
+          <span>Agrega, edita y elimina soluciones sin complicaciones técnicas.</span>
+        </div>
+        <div class="highlight-card">
+          <strong>Experiencia tipo showcase</strong>
+          <span>Haz que cada solución se vea más como oferta y menos como ficha fría.</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="catalog-section" id="catalogo">
+      <div class="section-head">
+        <div>
+          <h2>Catálogo de soluciones</h2>
+          <p>Explora propuestas listas para presentar a clientes, equipos o aliados.</p>
+        </div>
+      </div>
+
+      <div class="filters-bar">
+        <input type="text" id="search-input" placeholder="Buscar por nombre..." />
+        <select id="category-filter">
+          <option value="">Todas las categorías</option>
+        </select>
+      </div>
+
+      <div id="solutions-grid" class="solutions-grid"></div>
+    </section>
+
+    <aside class="admin-panel" id="admin">
+      <div class="section-head">
+        <div>
+          <h2>Administración</h2>
+          <p>Actualiza el catálogo y mantén tus soluciones siempre al día.</p>
+        </div>
+      </div>
+
+      <form id="solution-form" class="solution-form">
+        <input type="hidden" id="solution-id" />
+
+        <label>
+          <span>Nombre</span>
+          <input type="text" id="nombre" placeholder="Ej. Chatbot de atención" required />
+        </label>
+
+        <label>
+          <span>Ícono</span>
+          <input type="text" id="icono" placeholder="Ej. 💬" required />
+        </label>
+
+        <label>
+          <span>Imagen (URL opcional)</span>
+          <input type="text" id="imagen" placeholder="https://..." />
+        </label>
+
+        <label>
+          <span>Categoría</span>
+          <input type="text" id="categoria" placeholder="Ej. Automatización" required />
+        </label>
+
+        <label>
+          <span>Descripción corta</span>
+          <input type="text" id="descripcion_corta" placeholder="Resumen breve de la solución" required />
+        </label>
+
+        <label>
+          <span>Caso de uso</span>
+          <textarea id="caso_uso" placeholder="Describe cómo se usa la solución" required></textarea>
+        </label>
+
+        <label>
+          <span>Beneficios</span>
+          <textarea id="beneficios" placeholder="Beneficios separados por comas"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Guardar</button>
+          <button type="button" id="cancel-edit" class="btn btn-secondary">Cancelar</button>
+        </div>
+      </form>
+    </aside>
+  </main>
+
+  <div id="detail-modal" class="modal hidden">
+    <div class="modal-backdrop" id="modal-close"></div>
+    <div class="modal-card">
+      <button class="modal-x" id="modal-x" aria-label="Cerrar">×</button>
+      <div id="solution-detail"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
